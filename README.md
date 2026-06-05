@@ -2,6 +2,8 @@
 
 An edge browser extension. Type keyword+space and content to do something.
 
+![demo](screenshot/a.gif)
+
 ## Usage
 
 Find a path to store Swisearch.
